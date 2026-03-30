@@ -1,0 +1,4 @@
+weather_etl.db
+venv/
+__pycache__/
+*.pyc
